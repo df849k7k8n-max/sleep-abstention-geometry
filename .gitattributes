@@ -1,0 +1,4 @@
+# Byte-for-byte fidelity: SHA256SUMS must verify on any platform.
+# Without this, core.autocrlf rewrites line endings on checkout and every
+# hash in SHA256SUMS fails on a fresh clone.
+* -text

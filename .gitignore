@@ -1,0 +1,11 @@
+# the gate only needs the reference; the cache is obtained separately
+cache/
+dist/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.zip
+SHA256SUMS.tmp
+
+# HMC cache is never distributed
+cache/hmc/
